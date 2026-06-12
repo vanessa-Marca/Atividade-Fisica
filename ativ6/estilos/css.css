@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: gainsboro;
+    font-family: 'Gill Sans MT', Calibri, sans-serif; 
+    font-weight: bold;
+    text-align: center; 
+}
+
+.header {
+    background: linear-gradient(to right, lightslategray, silver);
+    padding: 15px;
+    border-bottom: 3px groove gray;
+    overflow: hidden; 
+}
+
+.h1 {
+    color: white;
+    text-shadow: 3px 3px gray;
+    margin-bottom: 10px;
+}
+
+#botao_menu {
+    width: 20px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: darkslategray;
+    font-size: 1.5rem;
+    display: block;
+    padding: 10px;
+}
+
+main {
+    margin: 40px auto;
+}
+
+#foto_principal {
+   width: 80%;
+   filter: drop-shadow(5px 5px lightgreen); 
+   padding: 15px; 
+}
+
+h2 {
+   color: darkslategray;
+   font-size: 1.5rem;
+   padding: 15px;
+}
+
+h3 {
+    text-shadow: 1px 1px darkslategray;
+    padding: 10px;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background: linear-gradient(to right, whitesmoke, lightgreen);
+    color: gray;
+    width: 90%;
+    margin: 20px auto;
+    padding: 30px;
+}
+
+.container img {
+    padding: 20px;
+    width: 90%;
+}
+
+@media (min-width: 768px) {
+    .header {
+        padding-bottom: 25px;
+    }
+    
+    #botao_menu {
+        display: none;
+    }
+
+    .menu ul {
+        display: flex; 
+        justify-content: center;
+    }
+
+    .menu li {
+        width: 30%;
+    }
+
+    .menu li:hover {
+       background-color: rgba(144, 238, 144, 0.5); 
+
+    }
+
+    #foto_principal {
+        width: 40%; 
+    }
+
+    .container {
+        flex-wrap: nowrap; 
+    }
+
+    .container img {
+        width: 30%; 
+    }
+}
